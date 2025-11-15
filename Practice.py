@@ -1,0 +1,6 @@
+name=input("Enter your name:")
+grade=input("Enter your grade:")
+subject=input("Enter your subject:")
+print("Your name is",name)
+print("Your grade is",grade)
+print("Your subject is",subject)
